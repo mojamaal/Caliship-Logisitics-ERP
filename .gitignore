@@ -1,0 +1,10 @@
+# Local / generated
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+*.log
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
